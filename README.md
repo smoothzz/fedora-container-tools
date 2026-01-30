@@ -20,6 +20,3 @@ podman run -it -d --userns=keep-id --security-opt label=disable --name tools --h
 ## Notes
 - Inspect or adapt the Containerfile for installed packages and entrypoint behavior.
 - Add project files to the build context as needed.
-
-## License
-Choose and document a license appropriate for this repository.
